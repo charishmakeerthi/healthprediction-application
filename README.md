@@ -127,10 +127,6 @@ Produced by `python scripts/run_assignment_records.py` against a live server (an
 
 CRUD demonstration: **Update** – Prem Kumar's email changed to `gokul@infocare.com`; **Delete** – Darryl Tim removed; the list then shows Robyn Pears, Sam Kerr, Madison XI, Tenille Singh and Prem Kumar. Data survives a server restart (verified).
 
-## Video
-
-See [`docs/VIDEO_SCRIPT.md`](docs/VIDEO_SCRIPT.md) and [`docs/INTERVIEW_NOTES.md`](docs/INTERVIEW_NOTES.md).
-
 ## Security
 
 No secrets are committed. `.env` is git-ignored; `backend/.env.example` and `frontend/.env.example` contain only placeholders. The API key lives only in the backend environment.
