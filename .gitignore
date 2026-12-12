@@ -23,3 +23,7 @@ dist/
 .DS_Store
 .idea/
 .vscode/
+
+# local interview/video notes (keep local only)
+docs/INTERVIEW_NOTES.md
+docs/VIDEO_SCRIPT.md
